@@ -22,6 +22,11 @@ For each demo, replace its `.demo-placeholder` element with the commented
 `engine.mp4` and `clustering.mp4` (H.264 MP4 for broad browser support).
 The video controls allow visitors to pause the looping demos.
 
+## Resume
+
+Replace `resume.pdf` to update the resume. The homepage links to `resume/`,
+which displays the PDF and includes direct open and download links.
+
 ## GitHub Pages
 
 Push the contents of this folder to a GitHub repository. In the repository's

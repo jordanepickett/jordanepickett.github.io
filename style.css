@@ -202,6 +202,22 @@ a:focus-visible {
   outline-offset: 5px;
 }
 
+.resume-page {
+  width: min(100% - 40px, 1100px);
+  padding-top: 32px;
+}
+
+.resume-page header {
+  margin-bottom: 24px;
+}
+
+.resume-viewer {
+  display: block;
+  width: 100%;
+  height: 80vh;
+  border: 1px solid var(--accent-border);
+}
+
 footer {
   margin-top: 64px;
   padding-top: 20px;
